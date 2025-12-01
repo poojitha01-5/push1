@@ -1,0 +1,5 @@
+langchain
+langchain-google-genai
+google-search-results
+langchainhub
+google-api-python-client
